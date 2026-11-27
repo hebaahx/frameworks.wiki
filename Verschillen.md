@@ -19,7 +19,6 @@ Dezelfde HvANA-pagina (header, HvA-Meter en artikelkaarten) gebouwd in vier fram
 | **Opstartcommando** | `npm run dev` | `npm start` | `npm start` | `npm run dev` |
 | **Poort (standaard)** | 5173 (Vite) | 3333 | 8080 | 3000 |
 
-> **Let op:** de Svelte-kolom is gebaseerd op twee bestanden (met `$lib`, dus waarschijnlijk SvelteKit). Poortnummers zijn standaardwaarden en kunnen afwijken.
 
 ## Belangrijkste verschillen
 
